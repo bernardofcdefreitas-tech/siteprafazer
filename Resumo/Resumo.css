@@ -1,0 +1,243 @@
+* {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ececec;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    padding: 40px 0;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 45px;
+    color: #0B8F4D;
+    font-weight: bold;
+    line-height: 75px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #0B8F4D;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #005f32;
+    transform: scale(1.05);
+}
+
+.card-produto {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+    border-radius: 15px;
+    padding: 30px;
+    background-color: #DFF5E5;
+    border: 2px solid #0B8F4D;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.header-2 {
+    color: #0B8F4D;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.info-produto {
+    width: 100%;
+    max-width: 500px;
+    color: black;
+    font-size: 14px;
+    margin-bottom: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.info-produto h2 {
+    font-size: 38px;
+    margin-bottom: 25px;
+    color: #0B8F4D;
+}
+
+.div-bone {
+    display: flex;
+    width: 350px;
+    height: 300px;
+    padding: 15px;
+    background-image: url(../imagens/produtos/bonesport-preto.png);
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    justify-content: center;
+    align-items: center;
+}
+
+.minha-tabela {
+    width: 420px;
+    border-collapse: separate;
+    border-spacing: 0;
+    overflow: hidden;
+    border: 2px solid #0B8F4D;
+    border-radius: 15px;
+    margin: 0 auto 30px;
+    background-color: white;
+}
+
+.minha-tabela th {
+    background-color: white !important;
+    color: #0B8F4D !important;
+    font-weight: bold;
+    padding: 14px !important;
+    width: 40%;
+    text-align: center;
+    border-bottom: 1px solid #0B8F4D;
+    border-right: 1px solid #0B8F4D;
+}
+
+.minha-tabela td {
+    background-color: white !important;
+    color: #0B8F4D !important;
+    font-weight: bold;
+    text-align: center;
+    padding: 14px !important;
+    border-bottom: 1px solid #0B8F4D;
+    border-right: 1px solid #0B8F4D;
+}
+
+.minha-tabela th:last-child,
+.minha-tabela td:last-child {
+    border-right: none;
+}
+
+.minha-tabela tr:last-child td,
+.minha-tabela tr:last-child th {
+    border-bottom: none;
+}
+
+h2 {
+    color: #0B8F4D;
+}
+
+.preco {
+    color: #fc1004;
+    font-size: 18px;
+    margin-top: 25px;
+}
+
+.preco-antigo {
+    color: #666;
+    text-decoration: line-through;
+}
+
+.btn-primary {
+    color: white !important;
+    background-color: #0B8F4D !important;
+    border-radius: 15px;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    width: 200px;
+    height: 55px;
+    font-size: 20px;
+    transition: 0.3s;
+    margin-top: 25px;
+}
+
+.btn-primary:hover {
+    background-color: #006f3b !important;
+    transform: translateY(-3px) !important;
+    box-shadow: none !important;
+}
+
+.col-12 {
+    display: flex;
+    justify-content: center;
+}
+
+footer {
+    margin-top: 80px;
+    background-color: #dfeadf;
+    border-top: 2px solid #008f4c;
+    padding: 40px;
+    text-align: center;
+}
+
+footer h2 {
+    color: #008f4c;
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+footer a {
+    color: #008f4c !important;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+footer p {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+@media (min-width: 480px) and (max-width: 1024px) {
+
+    .card-produto {
+        width: 90%;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .div-bone {
+        width: 280px;
+        height: 260px;
+    }
+
+    .minha-tabela {
+        width: 350px;
+    }
+}
+
+@media (min-width: 1025px) {
+
+    .card-produto {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .div-bone {
+        width: 400px;
+        height: 320px;
+    }
+
+    .minha-tabela {
+        width: 420px;
+    }
+
+    td {
+        font-size: 16px;
+    }
+}

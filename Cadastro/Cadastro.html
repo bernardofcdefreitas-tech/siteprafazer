@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+
+    <link rel="stylesheet" href="Cadastro.css">
+    <link rel="stylesheet" href="../Global.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="conteiner">
+
+        <header class="header1">
+            <h1>cadastre-se na Lacoste para <br> receber 10% de desconto</h1>
+        </header>
+
+        <nav class="nav-1">
+            <a href="../Detalhes/Detalhes.html">Detalhes</a>
+            <a href="../EsqueceuSenha/EsqueceuSenha.html">EsqueceuSenha</a>
+            <a href="../Listagem/Listagem.html">Listagem</a>
+            <a href="../Login/Login.html">Login</a>
+            <a href="../Resumo/Resumo.html">Resumo</a>
+            <a href="../index.html">Inicio</a>
+        </nav>
+
+    </div>
+
+    <main class="container mt-5">
+
+        <section>
+
+            <h2 class="mb-4">Preencha seus dados</h2>
+
+            <form
+                class="row g-3 needs-validation"
+                novalidate
+                onsubmit="realizarCadastro(event)"
+            >
+
+               
+                <div class="col-md-4 position-relative">
+
+                    <label for="nomeusuario" class="form-label">
+                        Nome Completo
+                    </label>
+
+                    <input
+                        type="text"
+                        class="form-control"
+                        id="nomeusuario"
+                        required
+                    >
+
+                    <div class="valid-tooltip">
+                        Parece ótimo!
+                    </div>
+
+                </div>
+
+                
+                <div class="col-md-4 position-relative">
+
+                    <label for="telefoneusuario" class="form-label">
+                        Telefone
+                    </label>
+
+                    <input
+                        type="text"
+                        class="form-control"
+                        id="telefoneusuario"
+                        required
+                    >
+
+                    <div class="valid-tooltip">
+                        Parece ótimo!
+                    </div>
+
+                </div>
+
+                
+                <div class="col-md-4 position-relative">
+
+                    <label for="emailusuario" class="form-label">
+                        E-mail
+                    </label>
+
+                    <div class="input-group has-validation">
+
+                        <span class="input-group-text">
+                            @
+                        </span>
+
+                        <input
+                            type="email"
+                            class="form-control"
+                            id="emailusuario"
+                            required
+                        >
+
+                        <div class="invalid-tooltip">
+                            Escolha um usuário válido e único.
+                        </div>
+
+                    </div>
+
+                </div>
+
+                
+                <div class="col-md-6 position-relative">
+
+                    <label for="cidadeusuario" class="form-label">
+                        Cidade
+                    </label>
+
+                    <input
+                        type="text"
+                        class="form-control"
+                        id="cidadeusuario"
+                        required
+                    >
+
+                    <div class="invalid-tooltip">
+                        Informe uma cidade válida.
+                    </div>
+
+                </div>
+
+                
+                <div class="col-md-3 position-relative">
+
+                    <label for="estadousuario" class="form-label">
+                        Estado
+                    </label>
+
+                    <select
+                        class="form-select"
+                        id="estadousuario"
+                        required
+                    >
+
+                        <option selected disabled value="">
+                            Selecione
+                        </option>
+
+                        <option>Acre (AC)</option>
+                        <option>Alagoas (AL)</option>
+                        <option>Amapá (AP)</option>
+                        <option>Amazonas (AM)</option>
+                        <option>Bahia (BA)</option>
+                        <option>Ceará (CE)</option>
+                        <option>Distrito Federal (DF)</option>
+                        <option>Espírito Santo (ES)</option>
+                        <option>Goiás (GO)</option>
+                        <option>Maranhão (MA)</option>
+                        <option>Mato Grosso (MT)</option>
+                        <option>Mato Grosso do Sul (MS)</option>
+                        <option>Minas Gerais (MG)</option>
+                        <option>Pará (PA)</option>
+                        <option>Paraná (PR)</option>
+                        <option>Pernambuco (PE)</option>
+                        <option>Piauí (PI)</option>
+                        <option>Rio de Janeiro (RJ)</option>
+                        <option>Rio Grande do Norte (RN)</option>
+                        <option>Rio Grande do Sul (RS)</option>
+                        <option>Rondônia (RO)</option>
+                        <option>Roraima (RR)</option>
+                        <option>Santa Catarina (SC)</option>
+                        <option>São Paulo (SP)</option>
+                        <option>Sergipe (SE)</option>
+                        <option>Tocantins (TO)</option>
+
+                    </select>
+
+                    <div class="invalid-tooltip">
+                        Selecione um estado válido.
+                    </div>
+
+                </div>
+
+                
+                <div class="col-md-3 position-relative">
+
+                    <label for="cepusuario" class="form-label">
+                        CEP
+                    </label>
+
+                    <input
+                        type="text"
+                        class="form-control"
+                        id="cepusuario"
+                        required
+                    >
+
+                    <div class="invalid-tooltip">
+                        Informe um CEP válido.
+                    </div>
+
+                </div>
+
+               
+                <div class="col-md-3 position-relative">
+
+                    <label for="senhausuario" class="form-label">
+                        Senha
+                    </label>
+
+                    <input
+                        type="password"
+                        class="form-control"
+                        id="senhausuario"
+                        required
+                    >
+
+                </div>
+
+                
+                <div class="col-md-3 position-relative">
+
+                    <label for="confirmarsenha" class="form-label">
+                        Confirme Sua Senha
+                    </label>
+
+                    <input
+                        type="password"
+                        class="form-control"
+                        id="confirmarsenha"
+                        required
+                    >
+
+                    <div class="invalid-tooltip">
+                        Confirme a senha
+                    </div>
+
+                </div>
+
+                <div class="col-12">
+
+                    <button class="btn btn-primary" type="submit">
+                        Enviar formulário
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <section class="logo-area">
+        <div class="logo-lacoste"></div>
+    </section>
+
+    <footer class="footer">
+
+        <h2>links uteis</h2>
+
+        <p>
+            <a
+                class="a-footer"
+                href="https://www.lacoste.com/br/lacoste/explorar/tendencia/emerging-from-summer/?utm_source=google&utm_medium=cpc&utm_campaign=[Raccoon][BR][S][Institucional]Puro&utm_content=Puro&utm_term=Emmerging_From_Summer&gad_source=1&gad_campaignid=18592045191&gbraid=0AAAAAC55wIRgpqp60xq7KUtwc4A_FBmD2&gclid=CjwKCAjw2rrQBhBuEiwAarLWHZD7PGI2X2ob_pnYi6LVXXKB1vIR4zHLP5dWoTC4S2VrRuzx1gtvWRoCuI0QAvD_BwE">
+                Lacoste
+            </a>
+        </p>
+
+        <p>
+            feito para atividade do curso de front-end Sem fins comercias
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
